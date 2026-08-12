@@ -1,0 +1,33 @@
+# ---- 大型栅格与中间数据（不入库）----
+*.tif
+*.tfw
+*.ovr
+*.aux.xml
+*.tif.xml
+*.xml
+*.vat.cpg
+*.vat.dbf
+*.vat.dbf.*.lock
+*.sr.lock
+
+# ---- 模型文件 ----
+*.pkl
+
+# ---- 数据目录（仅保留脚本、报告、图件与统计表）----
+01_raw_organized/
+02_preprocess/
+02_preprocess_new/
+03_indicators/
+03_indicators_new/
+04_sqi/
+05_pca_rsei/
+06_driving_factors/
+06_driving_factors_new/
+
+# ---- 超大 CSV ----
+valid_pixels.csv
+
+# ---- Python ----
+__pycache__/
+*.pyc
+.conda_env/
